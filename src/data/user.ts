@@ -33,7 +33,7 @@ I'm Habeel, a software engineer based in Kerala, India. I work across the fronte
 
 At Harmony AI, I built inventory forecasting tools for manufacturing clients and a SQL Server-to-PostgreSQL replication service. At OddsView (YC W24), I worked on live sports data, streaming APIs, and AWS infrastructure, reducing ingestion latency and compute costs.
 
-My own projects include LoopAutomata, an AI video production workflow, and GradeIT, a code grading platform for faculty and students.
+My own projects include [Inkframe](https://inkedframe.com), a hand-drawn AI explainer video maker, and GradeIT, a code grading platform for faculty and students.
 
 I can help your team:
 - Build web products, dashboards, and internal tools with authentication and role-based access.
@@ -48,6 +48,6 @@ For an engineering role or a client project, email me with the team, the problem
   ogImage:
     "https://raw.githubusercontent.com/Habeel-Shamsudeen/habeel.live/main/public/desktop-dark-theme.png",
   keywords:
-    "habeel, habeel shamsudeen, software engineer, full-stack engineer, backend engineer, web developer, react, nextjs, typescript, python, harmony ai, oddsview, loopautomata, gradeit, postgresql, redis, aws, kerala, india",
+    "habeel, habeel shamsudeen, software engineer, full-stack engineer, backend engineer, web developer, react, nextjs, typescript, python, harmony ai, oddsview, inkframe, gradeit, postgresql, redis, aws, kerala, india",
   dateCreated: "2025-08-04", // YYYY-MM-DD
 };

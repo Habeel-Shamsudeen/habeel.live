@@ -2,13 +2,14 @@ import type { Project } from "../types/projects";
 
 export const PROJECTS: Project[] = [
   {
-    id: "loopautomata",
-    title: "LoopAutomata",
+    id: "inkframe",
+    title: "Inkframe",
     period: {
       start: "02.2026",
       end: "04.2026",
     },
-    summary: "AI video production, from brief to review and publishing.",
+    summary: "Hand-drawn AI explainer videos, from a question, notes or a PDF.",
+    link: "https://inkedframe.com",
     skills: [
       "Next.js",
       "Express",
@@ -23,7 +24,9 @@ export const PROJECTS: Project[] = [
 
 - Built a queue-driven pipeline with BullMQ, Redis, and Python workers for scripts, assets, scenes, stitching, and thumbnails.
 - Added live progress through server-sent events (SSE), retries, and stale-job timeouts so users can follow long-running generation jobs and recover from failures.
-- Implemented R2/S3 asset storage and credit escrow/refunds alongside the Next.js application and Express backend.`,
+- Implemented R2/S3 asset storage and credit escrow/refunds alongside the Next.js application and Express backend.
+
+Live at [inkedframe.com](https://inkedframe.com), with API and MCP docs at [docs.inkedframe.com](https://docs.inkedframe.com).`,
     isExpanded: true,
   },
   {
