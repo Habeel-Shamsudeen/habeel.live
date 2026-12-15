@@ -16,11 +16,7 @@ export const USER = {
   phoneNumber: "KzkxODA3NTgxNDc0Ng", // E.164 format, base64 encoded (https://t.io.vn/base64-string-converter)
   email: "aGFiZWVsLmNvbnRhY3RAZ21haWwuY29t", // base64 encoded
   website: "https://habeel.work",
-  otherWebsites: [
-    "https://grade-it-ten.vercel.app/",
-    "https://vserv.habeel.live",
-    "https://habeelstodoapp.vercel.app/",
-  ],
+  otherWebsites: ["https://grade-it-ten.vercel.app/"],
   jobTitle: "Full-stack Software Engineer",
   jobs: [] as { title: string; company: string; website: string }[],
   education: {

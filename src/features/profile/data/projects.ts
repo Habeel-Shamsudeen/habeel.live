@@ -56,42 +56,17 @@ Live at [inkedframe.com](https://inkedframe.com), with API and MCP docs at [docs
   {
     id: "vserv",
     title: "VServ",
-    summary: "Vehicle service scheduling and workshop management.",
+    summary: "Internal workshop management tool for a vehicle service center.",
     period: {
       start: "10.2024",
       end: "11.2024",
     },
-    link: "https://vserv.habeel.live",
     skills: ["Next.js", "Tailwind CSS", "Prisma", "PostgreSQL"],
-    description: `I built a workshop management application with separate views for customers, mechanics, and administrators.
+    description: `A client project: I built an internal tool for a vehicle service center to run its workshop, with separate views for customers, mechanics, and administrators.
 
 - Implemented multi-role authentication with NextAuth.
 - Built admin dashboards for service statistics and work assignments.
 - Added service scheduling and payment handling to support the workshop workflow.`,
-    isExpanded: false,
-  },
-  {
-    id: "taskflow",
-    title: "TaskFlow",
-    summary: "Task management with drag-and-drop organization.",
-    period: {
-      start: "09.2024",
-      end: "10.2024",
-    },
-    link: "https://habeelstodoapp.vercel.app/",
-    skills: [
-      "Next.js",
-      "Tailwind CSS",
-      "Node.js",
-      "Express",
-      "Prisma",
-      "PostgreSQL",
-    ],
-    description: `I built a responsive task management application for organizing and updating day-to-day work.
-
-- Added drag-and-drop task ordering with React Beautiful DnD.
-- Implemented JWT authentication, session handling, and task creation, editing, and deletion.
-- Built layouts for desktop and mobile use.`,
     isExpanded: false,
   },
   {
